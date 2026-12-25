@@ -1,0 +1,3 @@
+metric,n,flips,auroc,mw_p,logit_coef,logit_p
+H1_prev,342,36,0.5223,0.6617,0.1602,0.6743
+H5_prev,342,36,0.5017,0.9737,0.7351,0.2497
